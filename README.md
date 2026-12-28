@@ -6,6 +6,14 @@ Lumina is an AI-enabled business operating platform for freelancers, independent
 
 Lumina is the 2027 flagship engineering project: a real product to build progressively while learning how to design, implement, operate, and evolve dependable software systems.
 
+## Project documents
+
+- [Product charter](docs/PRODUCT_CHARTER.md) — product purpose, audience, boundaries, and core workflow.
+- [Project plan](docs/PROJECT_PLAN.md) — delivery phases, milestones, scope, and completion criteria.
+- [Business plan](docs/BUSINESS_PLAN.md) — customer hypotheses, positioning, revenue model, go-to-market, and validation gates.
+- [Learning and delivery roadmap](docs/ROADMAP.md) — progressive engineering learning and product stages.
+- [Engineering principles](docs/ENGINEERING_PRINCIPLES.md) — architecture, security, reliability, and quality principles.
+
 ## The purpose
 
 Independent professionals often run their business across disconnected tools and manual processes. Client information lives in one place, project work in another, proposals and invoices in documents, payments in a provider dashboard, and business performance in spreadsheets.
